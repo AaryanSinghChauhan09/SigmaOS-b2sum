@@ -1,18 +1,18 @@
 [package]
-name = "b2sum"
+name = "sigmaos-b2sum"
 version = "0.1.0"
 edition = "2021"
 rust-version = "1.75"
 authors = ["SigmaOS Contributors"]
 description = "SigmaOS component: b2sum"
-repository = "https://github.com/AaryanSinghChauhan09/b2sum"
+repository = "https://github.com/AaryanSinghChauhan09/SigmaOS-b2sum"
 license = "GPL-3.0-or-later"
 keywords = ["sigmaos", "os", "systems"]
 categories = ["os"]
 publish = false
 
 [lib]
-name = "b2sum_lib"
+name = "sigmaos_b2sum_lib"
 path = "src/lib.rs"
 crate-type = ["rlib"]
 
@@ -30,3 +30,7 @@ default = []
 opt-level = 3
 lto = true
 codegen-units = 1
+
+[[bin]]
+name = "sigmaos-b2sum"
+path = "src/main.rs"

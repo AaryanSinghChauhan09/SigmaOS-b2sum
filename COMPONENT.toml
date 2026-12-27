@@ -1,17 +1,17 @@
 [component]
-name = "b2sum"
+name = "SigmaOS-b2sum"
 tier = 2
-stability = "scaffold"
+stability = "beta"
 language = "rust"
 license = "GPL-3.0-or-later"
 description = "SigmaOS b2sum component"
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["b2b-checksum", "blake2b", "checksum-verify"]
 depends_on = []
 
 [maturity]
-status = "Scaffold"
-test_evidence = "Compiles and passes AAA unit tests"
-next_milestone = "Hardware and runtime integration"
+status = "Beta"
+test_evidence = "cargo test: 9 tests green; official BLAKE2b vectors; GNU b2sum byte-parity + --check interop verified"
+next_milestone = "Keyed/length variants; full check-mode flag parity"
