@@ -4,7 +4,7 @@ tier = 2
 stability = "beta"
 language = "rust"
 license = "GPL-3.0-or-later"
-description = "SigmaOS b2sum component"
+description = "BLAKE2b file integrity checksums — coreutils b2sum-compatible `<hash>  <file>` output"
 upstream = []
 
 [contract]
