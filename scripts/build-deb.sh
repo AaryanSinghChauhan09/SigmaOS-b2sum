@@ -89,7 +89,7 @@ Section: utils
 Priority: optional
 Depends: libc6
 Description: BLAKE2b file integrity checksums — coreutils b2sum-compatible hash output
- BLAKE2b file integrity checksums — coreutils b2sum-compatible hash output
+ SigmaOS component: BLAKE2b file integrity checksums — coreutils b2sum-compatible hash output
 CTL
 
 PKG_DESC="$(sed -n 's/^Description: //p' "${STAGE}/DEBIAN/control" | head -1)"
