@@ -2,6 +2,7 @@
 
 - [Home](Home.md)
 - [b2sum_Wiki](b2sum_Wiki.md) — SigmaOS-b2sum Component Wiki
+- [Development-Plan](Development-Plan.md) — SigmaOS-b2sum — Development Plan
 
 ## Fleet
 
