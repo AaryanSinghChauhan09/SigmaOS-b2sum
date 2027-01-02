@@ -1,3 +1,5 @@
+#![forbid(unsafe_code)]
+
 //! sigmaos-b2sum — BLAKE2b checksum CLI (coreutils b2sum parity).
 
 use std::io::Read;
